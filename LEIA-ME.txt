@@ -1,0 +1,27 @@
+ESCAPE ROOM - O LANCHE DESAPARECIDO
+VERSÃO PROFISSIONAL MÁXIMA
+
+O que já está pronto:
+- app em HTML, CSS e JavaScript
+- desafio final com cronômetro
+- tela de erro no desafio final
+- tela de tempo esgotado no desafio final
+- tela de vitória no desafio final
+- app instalável no celular (PWA)
+- ícones do app criados com a imagem da Júlia
+- áudios e imagens já organizados
+
+Como testar:
+1. abra o arquivo index.html no navegador
+
+Como publicar no Netlify:
+1. descompacte esta pasta
+2. entre em https://app.netlify.com
+3. clique em Add new site
+4. clique em Deploy manually
+5. arraste a pasta inteira para o Netlify
+
+Como instalar no celular:
+1. abra o link publicado no navegador do celular
+2. toque em "Instalar app" quando aparecer
+3. se o botão não aparecer, use o menu do navegador e escolha "Adicionar à tela inicial"
